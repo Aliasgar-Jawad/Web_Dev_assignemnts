@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChessArena - Play Chess Online</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+  <div class="page-layout">
+    <!-- Navbar -->
+    <header class="site-header">
+      <nav class="navbar">
+        <div class="nav-top">
+          <a href="#hero" class="logo">
+            <span class="logo-mark">CA</span>
+            <span class="logo-text">ChessArena</span>
+          </a>
+
+          <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+        </div>
+
+        <div class="nav-content" id="navContent">
+          <ul class="nav-links">
+            <li><a href="#hero">Play</a></li>
+            <li><a href="#features">Puzzles</a></li>
+            <li><a href="#features">Lessons</a></li>
+            <li><a href="#cta">Tournaments</a></li>
+          </ul>
+          <div class="nav-actions">
+            <button type="button" class="btn btn-primary" id="signupBtn">Sign Up</button>
+            <button type="button" class="btn btn-secondary" id="loginBtn">Log In</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <div class="main-wrapper">
+      <main>
+        <!-- Section 1: Hero -->
+        <section class="hero-section" id="hero">
+          <div class="container hero-grid">
+            <div class="hero-image-box">
+              <img src="Images/Screenshot%202026-12-03%20at%203.48.29%E2%80%AFPM.png" alt="Chessboard showing a winning checkmate position">
+            </div>
+            <div class="hero-text-box">
+              <h1>Play Chess Online on the #1 Arena!</h1>
+              <p class="hero-tagline">
+                Challenge players around the world, solve daily tactical puzzles, and improve your game step by step.
+              </p>
+              <div class="hero-stats">
+                <div class="stat-item">
+                  <span class="stat-number">15,000+</span>
+                  <span class="stat-label">Games Today</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number">8,400+</span>
+                  <span class="stat-label">Playing Now</span>
+                </div>
+              </div>
+              <div class="hero-buttons">
+                <button type="button" class="btn btn-primary btn-large" id="heroPlayBtn">
+                  Play Now
+                </button>
+                <button type="button" class="btn btn-dark btn-large" id="heroBotsBtn">
+                  Play vs Bots
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 2: Features -->
+        <section class="features-section" id="features">
+          <div class="container">
+            <div class="section-heading">
+              <h2>Everything You Need to Master Chess</h2>
+              <p>Explore game modes, puzzles, guided lessons, and competitive tournaments.</p>
+            </div>
+
+            <div class="features-grid">
+              <article class="feature-card">
+                <img src="Images/Screenshot%202026-12-03%20at%203.52.27%E2%80%AFPM.png" alt="Play Online against players and bots">
+                <div class="card-body">
+                  <h3>Play Online</h3>
+                  <p>Play blitz, rapid, or daily games against friends, online opponents, or computer bots.</p>
+                  <button type="button" class="btn btn-primary feature-btn" data-feature="Play Online">Start a Match</button>
+                </div>
+              </article>
+
+              <article class="feature-card">
+                <img src="Images/Screenshot%202026-12-03%20at%203.52.37%E2%80%AFPM.png" alt="Solve chess puzzles">
+                <div class="card-body">
+                  <h3>Puzzles</h3>
+                  <p>Train your tactical vision with thousands of puzzles and build your daily solving streak.</p>
+                  <button type="button" class="btn btn-primary feature-btn" data-feature="Puzzles">Solve Puzzles</button>
+                </div>
+              </article>
+
+              <article class="feature-card">
+                <img src="Images/Screenshot%202026-12-03%20at%203.52.14%E2%80%AFPM.png" alt="Interactive chess lessons">
+                <div class="card-body">
+                  <h3>Lessons</h3>
+                  <p>Learn openings, endgames, and strategy through guided lessons designed for every skill level.</p>
+                  <button type="button" class="btn btn-primary feature-btn" data-feature="Lessons">Start Learning</button>
+                </div>
+              </article>
+
+              <article class="feature-card">
+                <img src="Images/Screenshot%202026-12-03%20at%203.48.29%E2%80%AFPM.png" alt="Competitive chess tournaments">
+                <div class="card-body">
+                  <h3>Tournaments</h3>
+                  <p>Join daily arena events, climb the leaderboard, and test your skills in timed brackets.</p>
+                  <button type="button" class="btn btn-primary feature-btn" data-feature="Tournaments">Join Tournament</button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 3: Call to Action -->
+        <section class="cta-section" id="cta">
+          <div class="container cta-box">
+            <h2>Ready to Make Your First Move?</h2>
+            <p>Create a free account to track your rating, save games, and compete in daily events.</p>
+            <div class="cta-buttons">
+              <button type="button" class="btn btn-primary btn-large" id="ctaSignupBtn">Create Free Account</button>
+              <button type="button" class="btn btn-secondary btn-large" id="ctaPlayBtn">Play as Guest</button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <div class="container footer-content">
+          <div class="footer-links">
+            <a href="#hero">Help</a>
+            <a href="#features">Chess Terms</a>
+            <a href="#features">About</a>
+            <a href="#cta">Privacy</a>
+            <a href="#cta">Contact</a>
+          </div>
+          <div class="social-links">
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer">X</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+          <p class="copyright">ChessArena &copy; 2026. Inspired by Chess.com for educational purposes.</p>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="actionModal">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close modal">X</button>
+      <h3 id="modalTitle">Welcome to ChessArena</h3>
+      <p id="modalMessage">Ready to start playing?</p>
+      <button type="button" class="btn btn-primary" id="modalConfirmBtn">Continue</button>
+    </div>
+  </div>
+
+  <script src="Js/script.js"></script>
+</body>
+</html>
